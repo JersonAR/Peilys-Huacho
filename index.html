@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es-PE" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Peily's Fuente de Soda · Sodas artesanales, malteadas y wings en Huacho</title>
+<meta name="description" content="La primera fuente de soda de Huacho: 12 sabores de soda artesanal, bubble soda, malteadas, wings, boneless y hamburguesas. Av. 2 de Mayo 127, todos los días de 4 a 11 p. m. Arma tu pedido y envíalo por WhatsApp.">
+<meta name="theme-color" content="#e45f0a">
+<link rel="icon" href="img/favicon.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Peily's Fuente de Soda · Huacho">
+<meta property="og:description" content="Sodas artesanales, bubble soda, malteadas, wings y burgers. Arma tu pedido y envíalo por WhatsApp.">
+<meta property="og:image" content="https://peilyshuacho.roxanjer.com/img/og-peilys.jpg">
+<meta property="og:url" content="https://peilyshuacho.roxanjer.com/">
+<meta property="og:locale" content="es_PE">
+<link rel="canonical" href="https://peilyshuacho.roxanjer.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,600..800&family=Lobster&family=Nunito:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="css/peilys.css">
+<script>document.documentElement.classList.replace("no-js", "js");</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Peily's Fuente de Soda","servesCuisine":["Fuente de soda","Sodas artesanales","Malteadas","Wings","Hamburguesas"],"priceRange":"S/ 3 – 100","address":{"@type":"PostalAddress","streetAddress":"Av. 2 de Mayo 127","addressLocality":"Huacho","postalCode":"15136","addressRegion":"Lima","addressCountry":"PE"},"geo":{"@type":"GeoCoordinates","latitude":-11.1080288,"longitude":-77.6123933},"openingHours":"Mo-Su 16:00-23:00","sameAs":["https://www.instagram.com/peilysfuentedesoda/","https://www.tiktok.com/@peilysfuentedesoda","https://www.facebook.com/profile.php?id=61566610186211"]}</script>
+</head>
+<body>
+<a class="saltar" href="#carta">Saltar a la carta</a>
+
+<!-- Píldora flotante: marca + secciones + "Tu vaso" (el pedido) -->
+<header class="pildora" data-pildora>
+  <a class="pildora-marca" href="#inicio" aria-label="Peily's, ir al inicio">
+    <img src="img/logo-peilys-chico.webp" alt="" width="180" height="198">
+    <span>Peily's</span>
+  </a>
+  <nav class="pildora-nav" aria-label="Secciones">
+    <a href="#fuente">Sodas</a>
+    <a href="#carta">Carta</a>
+    <a href="#antojos">Antojos</a>
+    <a href="#visitanos">Visítanos</a>
+  </nav>
+  <button type="button" class="vasito" data-abrir-vaso aria-label="Ver tu pedido, 0 productos">
+    <svg viewBox="0 0 40 52" aria-hidden="true" class="vasito-svg">
+      <defs><clipPath id="vasito-clip"><path d="M8 6h24l-3 40a4 4 0 0 1-4 4H15a4 4 0 0 1-4-4z"/></clipPath></defs>
+      <g clip-path="url(#vasito-clip)"><rect class="vasito-nivel" x="0" y="0" width="40" height="52"/></g>
+      <path d="M8 6h24l-3 40a4 4 0 0 1-4 4H15a4 4 0 0 1-4-4z" class="vasito-borde"/>
+      <path d="M24 1l-3 12" class="vasito-cana"/>
+    </svg>
+    <span class="vasito-txt">Tu vaso</span>
+    <output data-cuenta>0</output>
+  </button>
+</header>
+
+<main>
+  <!-- HERO: el logo se arma; sus olas se vuelven las de la página -->
+  <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+    <div class="ola-colgante" aria-hidden="true"></div>
+    <div class="hero-grid">
+      <div class="hero-txt">
+        <p class="sello-chico">Av. 2 de Mayo 127 · Huacho</p>
+        <h1 id="hero-titulo"><span class="h1-linea">La primera</span> <em>fuente de soda</em> <span class="h1-linea">de Huacho</span></h1>
+        <p class="hero-lema">Gaseosa artesanal en 12 sabores, bubble soda, malteadas, wings y burgers. Arma tu pedido aquí y te respondemos por WhatsApp.</p>
+        <div class="hero-acciones">
+          <a class="btn btn-naranja" href="#fuente"><span>Elige tu soda</span></a>
+          <a class="btn btn-linea" href="#carta"><span>Ver la carta</span></a>
+        </div>
+        <p class="hero-hora" data-estado>Todos los días de 4 a 11 p. m.</p>
+      </div>
+      <div class="hero-logo" data-logo-hero>
+        <figure class="hero-soda s1"><img src="img/soda-gaseosa.webp" alt="Cliente de Peily's mostrando su gaseosa artesanal amarilla" width="640" height="800"></figure>
+        <figure class="hero-soda s2"><img src="img/soda-super-nova.webp" alt="Súper Nova morada en vaso tipo lata" width="640" height="800"></figure>
+        <img src="img/logo-peilys.webp" alt="Logo de Peily's: perrito con gorra turquesa y una botella de soda, Fuente de soda" width="884" height="970" class="hero-logo-img" fetchpriority="high">
+      </div>
+    </div>
+    <div class="cinta-sabores" aria-label="Sabores de soda artesanal">
+      <p class="cinta-titulo"><b>12 sabores</b> de soda artesanal · S/ 7</p>
+      <div class="cinta-pista" data-cinta></div>
+    </div>
+  </section>
+
+  <!-- LA FUENTE: el vaso se llena con el sabor que eliges -->
+  <section class="fuente seccion-ola" id="fuente" aria-labelledby="fuente-titulo">
+    <div class="fuente-cabeza">
+      <h2 id="fuente-titulo">Misión: <em>combatir este calor</em></h2>
+      <p>Gaseosa artesanal hecha en Peily's, con hielo. Elige el sabor y mira cómo se llena tu vaso. ¿Con bubbles? Le echamos popping boba.</p>
+    </div>
+    <div class="fuente-grid">
+      <div class="fuente-vaso" aria-hidden="true">
+        <svg viewBox="0 0 220 320" class="vaso-grande" data-vaso-grande>
+          <defs>
+            <clipPath id="vaso-clip"><path d="M36 40c0-10 8-18 18-18h112c10 0 18 8 18 18v228c0 16-13 30-30 30H66c-17 0-30-14-30-30z"/></clipPath>
+          </defs>
+          <g clip-path="url(#vaso-clip)">
+            <rect x="0" y="0" width="220" height="320" class="vaso-fondo"/>
+            <g class="vaso-liquido" data-liquido>
+              <path class="vaso-ola" d="M-220 0q27.5-14 55 0t55 0 55 0 55 0 55 0 55 0 55 0 55 0V330H-220z"/>
+            </g>
+            <g class="vaso-hielo"><rect x="70" y="120" width="44" height="40" rx="8"/><rect x="118" y="150" width="40" height="38" rx="8"/><rect x="84" y="176" width="38" height="36" rx="8"/></g>
+            <g class="vaso-bobas" data-bobas></g>
+            <g class="vaso-burbujas" data-vaso-burbujas></g>
+          </g>
+          <path d="M36 40c0-10 8-18 18-18h112c10 0 18 8 18 18v228c0 16-13 30-30 30H66c-17 0-30-14-30-30z" class="vaso-borde"/>
+          <path d="M150 0l-22 150" class="vaso-cana"/>
+          <path d="M52 60v170" class="vaso-brillo"/>
+        </svg>
+        <p class="vaso-etiqueta" data-vaso-etiqueta>Elige un sabor</p>
+      </div>
+      <div class="fuente-txt">
+        <fieldset class="sabores" data-sabores>
+          <legend>Sabor · S/ <span data-precio-soda>7</span></legend>
+        </fieldset>
+        <fieldset class="bobas" data-bobas-opciones>
+          <legend><label class="interruptor"><input type="checkbox" data-con-boba> <span>Hazla bubble: + popping boba <b>S/ 4</b></span></label></legend>
+        </fieldset>
+        <div class="fuente-pie">
+          <p class="fuente-total"><span data-resumen-soda>Soda artesanal</span> <b>S/ <span data-total-soda>7.00</span></b></p>
+          <button type="button" class="btn btn-crema" data-agregar-soda disabled><span>Elige un sabor</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARTA -->
+  <section class="carta seccion-ola" id="carta" aria-labelledby="carta-titulo">
+    <div class="carta-cabeza">
+      <h2 id="carta-titulo">La carta <em>completa</em></h2>
+      <p>Precios en soles. Toca <b>+</b> y va a tu vaso; al final nos mandas el pedido por WhatsApp.</p>
+    </div>
+    <nav class="carta-nav" aria-label="Categorías de la carta" data-carta-nav></nav>
+    <div class="carta-cuerpo" data-carta></div>
+    <noscript><p class="aviso">Activa JavaScript para armar tu pedido. Mientras tanto, escríbenos por WhatsApp o visítanos en Av. 2 de Mayo 127.</p></noscript>
+  </section>
+
+  <!-- ANTOJOS: temporada y promos publicadas en sus redes -->
+  <section class="antojos seccion-ola" id="antojos" aria-labelledby="antojos-titulo">
+    <div class="antojos-cabeza">
+      <h2 id="antojos-titulo">Antojos <em>de temporada</em></h2>
+    </div>
+    <div class="antojos-grid">
+      <article class="antojo antojo-grande">
+        <img src="img/navidad-malteadas.webp" alt="Tres malteadas navideñas: Hombre de Nieve, Grinch y Chocolate Crackle, frente al letrero de Peily's" width="900" height="1187" loading="lazy">
+        <div class="antojo-txt">
+          <h3>Malteadas navideñas</h3>
+          <p>Hombre de Nieve, Grinch y Chocolate Crackle: las malteadas de esta Navidad.</p>
+          <a class="btn btn-crema" data-preguntar="navidad" href="#"><span>Pregunta el precio</span></a>
+        </div>
+      </article>
+      <article class="antojo">
+        <img src="img/malteadas-2x1.webp" alt="Chica de Peily's sosteniendo dos malteadas de fresa" width="800" height="911" loading="lazy">
+        <div class="antojo-txt">
+          <h3>2x1 en malteadas</h3>
+          <p>Lunes y jueves. ¡El antojo se comparte!</p>
+          <a class="btn btn-crema" href="#cat-malteadas"><span>Ver malteadas</span></a>
+        </div>
+      </article>
+      <article class="antojo">
+        <img src="img/chocolate-crackle.webp" alt="Chocolate Crackle: chocolatada con crema, cereza y vaso con el sticker de Peily's" width="800" height="954" loading="lazy">
+        <div class="antojo-txt">
+          <h3>Chocolate Crackle</h3>
+          <p>Chocolate, crema y su cereza encima. Por tiempo limitado.</p>
+          <a class="btn btn-crema" data-preguntar="crackle" href="#"><span>Pregunta por él</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- EL LOCAL Y EL JEFE -->
+  <section class="local seccion-ola" id="local" aria-labelledby="local-titulo">
+    <div class="local-cabeza">
+      <h2 id="local-titulo">Tu ex era seco, <em>nosotros no</em></h2>
+      <p>Ven con tu gente a la Av. 2 de Mayo 127, o pide para llevar o por delivery.</p>
+    </div>
+    <div class="local-collage">
+      <figure class="foto f1"><img src="img/gaseosas-local.webp" alt="Cliente en Peily's señalando su gaseosa artesanal, con papas y hamburguesa" width="800" height="1194" loading="lazy"></figure>
+      <figure class="foto f2"><img src="img/hamburguesa.webp" alt="Hamburguesa con banderita de Peily's sobre el papel de bandeja con la mascota" width="900" height="754" loading="lazy"></figure>
+      <figure class="foto f4"><img src="img/fachada.webp" alt="Letrero iluminado de Peily's Fuente de soda en la fachada" width="900" height="671" loading="lazy"></figure>
+    </div>
+    <aside class="jefe" aria-labelledby="jefe-titulo">
+      <img src="img/jefe-peily.webp" alt="El perrito Peily con un cartel que dice: besitos gratis por cualquier compra" width="700" height="995" loading="lazy">
+      <div>
+        <h3 id="jefe-titulo">¿Ya conoces al <em>verdadero Peily's?</em></h3>
+        <p>Es el jefe de la casa. Su oferta: besitos gratis por cualquier compra.</p>
+      </div>
+    </aside>
+  </section>
+
+  <!-- VISÍTANOS -->
+  <section class="visitanos seccion-ola" id="visitanos" aria-labelledby="visitanos-titulo">
+    <div class="visitanos-grid">
+      <div class="visitanos-txt">
+        <h2 id="visitanos-titulo">Ubícanos <em>en la 2 de Mayo</em></h2>
+        <dl class="datos">
+          <div><dt>Dónde</dt><dd data-direccion>Av. 2 de Mayo 127, Huacho</dd><dd class="sub" data-referencia>A unos pasos de la plazuela 2 de Mayo</dd></div>
+          <div><dt>Cuándo</dt><dd data-horario>Todos los días de 4:00 p. m. a 11:00 p. m.</dd><dd class="sub" data-estado-largo></dd></div>
+          <div><dt>Cómo</dt><dd>En el local, para llevar o delivery</dd></div>
+          <div data-fila-telefono hidden><dt>Teléfono</dt><dd><a data-telefono href="#"></a></dd></div>
+        </dl>
+        <div class="visitanos-acciones">
+          <a class="btn btn-naranja" data-mapa href="https://maps.app.goo.gl/AuG7NH953dv1bN886" target="_blank" rel="noopener"><span>Cómo llegar</span></a>
+          <a class="btn btn-crema" data-preguntar="hola" href="#"><span>Escríbenos</span></a>
+        </div>
+        <ul class="redes">
+          <li><a data-red="instagram" href="https://www.instagram.com/peilysfuentedesoda/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a data-red="tiktok" href="https://www.tiktok.com/@peilysfuentedesoda" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a data-red="facebook" href="https://www.facebook.com/profile.php?id=61566610186211" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+      <div class="mapa" data-mapa-caja>
+        <button type="button" class="mapa-cargar" data-cargar-mapa>
+          <img src="img/fachada.webp" alt="" width="900" height="671" loading="lazy">
+          <span>Ver el mapa aquí</span>
+        </button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie seccion-ola">
+  <img src="img/logo-peilys.webp" alt="" width="884" height="970" class="pie-logo" loading="lazy">
+  <p class="pie-firma">Peily's Fuente de Soda <span class="corazones" aria-hidden="true"><i></i><i></i></span></p>
+  <p class="pie-nota">Pedidos por WhatsApp. Precios en soles. Venta de alcohol solo a mayores de 18 años.</p>
+  <p class="pie-credito" data-credito hidden>Web hecha por <a data-dueno href="#" target="_blank" rel="noopener">Jerson</a></p>
+</footer>
+
+<a class="dueno" data-dueno-flotante href="#" target="_blank" rel="noopener" hidden>¿Eres el dueño? Esta web puede ser tuya</a>
+
+<!-- TU VASO: el pedido -->
+<div class="vaso-panel" data-panel hidden>
+  <div class="vaso-velo" data-cerrar-vaso></div>
+  <aside class="vaso-hoja" role="dialog" aria-modal="true" aria-labelledby="panel-titulo" tabindex="-1">
+    <header class="hoja-cabeza">
+      <h2 id="panel-titulo">Tu vaso</h2>
+      <button type="button" class="cerrar" data-cerrar-vaso aria-label="Cerrar el pedido">×</button>
+    </header>
+    <div class="hoja-vaso" aria-hidden="true">
+      <svg viewBox="0 0 120 150" class="capas">
+        <defs><clipPath id="capas-clip"><path d="M20 12h80l-8 124a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9z"/></clipPath></defs>
+        <g clip-path="url(#capas-clip)" data-capas></g>
+        <path d="M20 12h80l-8 124a10 10 0 0 1-10 9H38a10 10 0 0 1-10-9z" class="capas-borde"/>
+      </svg>
+      <p class="hoja-total">Total<br><b>S/ <span data-total>0.00</span></b></p>
+    </div>
+    <p class="vacio" data-vacio>Tu vaso está vacío… y así no se puede. Elige algo de la carta.</p>
+    <ul class="lineas" data-lineas></ul>
+    <form class="hoja-form" data-form novalidate>
+      <fieldset class="modo">
+        <legend>¿Cómo lo quieres?</legend>
+        <label><input type="radio" name="modo" value="Para llevar (recojo en el local)" required> <span>Recojo</span></label>
+        <label><input type="radio" name="modo" value="Delivery"> <span>Delivery</span></label>
+        <label><input type="radio" name="modo" value="Para comer en el local"> <span>En el local</span></label>
+      </fieldset>
+      <label class="campo">Tu nombre <input name="nombre" autocomplete="given-name" required maxlength="60"></label>
+      <label class="campo" data-solo-delivery hidden>Dirección de entrega <input name="direccion" autocomplete="street-address" maxlength="140"></label>
+      <label class="campo" data-solo-delivery hidden>Referencia <input name="referencia" maxlength="120" placeholder="Opcional"></label>
+      <label class="campo">Algo más <textarea name="nota" rows="2" maxlength="300" placeholder="Opcional: sin cebolla, hora de recojo…"></textarea></label>
+      <p class="error" data-error role="alert"></p>
+      <button type="submit" class="btn btn-naranja btn-ancho" data-enviar><span>Enviar pedido por WhatsApp</span></button>
+      <p class="hoja-nota">Se abrirá WhatsApp con tu pedido listo para enviar. El pedido queda confirmado cuando Peily's te responda; el costo del delivery te lo dicen ahí.</p>
+    </form>
+  </aside>
+</div>
+
+<div class="aviso-agregado" data-toast role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/carta-data.js"></script>
+<script src="js/peilys.js"></script>
+</body>
+</html>
